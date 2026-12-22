@@ -1,0 +1,105 @@
+{
+  "id": "community.tamil.safe.catalog",
+  "version": "1.0.0",
+  "name": "Tamil Movies 1950-Today (Safe)",
+  "description": "Family-safe Tamil cinema catalog, 1950 to present. Adult/A/S-rated content filtered out. Metadata: Wikidata + IMDb datasets. Streams resolve via your installed providers.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "tamil-1950s",
+      "name": "Tamil Movies 1950s",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "tamil-1960s",
+      "name": "Tamil Movies 1960s",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "tamil-1970s",
+      "name": "Tamil Movies 1970s",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "tamil-1980s",
+      "name": "Tamil Movies 1980s",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "tamil-1990s",
+      "name": "Tamil Movies 1990s",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "tamil-2000s",
+      "name": "Tamil Movies 2000s",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "tamil-2010s",
+      "name": "Tamil Movies 2010s",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "tamil-2020s",
+      "name": "Tamil Movies 2020s",
+      "extra": [
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
